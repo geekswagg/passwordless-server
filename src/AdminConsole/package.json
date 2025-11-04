@@ -12,7 +12,7 @@
   "license": "ISC",
   "dependencies": {
     "@passwordlessdev/passwordless-client": "1.1.2",
-    "apexcharts": "3.46.0",
+    "apexcharts": "3.54.1",
     "es-module-shims": "1.8.3",
     "tailwindcss": "3.4.1",
     "vue": "3.4.19"
